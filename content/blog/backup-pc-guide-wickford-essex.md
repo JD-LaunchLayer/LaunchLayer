@@ -4,7 +4,7 @@ title: How to Back Up a PC in Wickford | Simple Essex Guide
 headline: How to Back Up Your PC in Wickford Before It Dies
 description: A plain-English backup guide for Wickford homes and small businesses. What to copy first, and when a local workshop should take the disk.
 date: 2026-12-02
-draft: true
+draft: false
 category: Useful Tips
 category_path: Useful+Tips
 author: The LaunchLayer workshop
