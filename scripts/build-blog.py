@@ -809,7 +809,7 @@ def render_post(path: Path, meta: dict[str, str], body: str) -> Path:
   <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/design-tokens.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="13fbd69e-1f5b-4c12-b4b3-0b859486451a" data-domains="launchlayer.uk"></script>
-  <link rel="stylesheet" href="/assets/css/global-nav-footer.css?v=footer-20260928c">
+  <link rel="stylesheet" href="/assets/css/global-nav-footer.css?v=footer-20261208a">
   <link rel="stylesheet" href="/assets/css/cookie-consent.css">
   <link rel="stylesheet" href="/assets/css/custom.css">
   <link rel="stylesheet" href="/assets/css/site-glass.css">
@@ -823,7 +823,7 @@ def render_post(path: Path, meta: dict[str, str], body: str) -> Path:
       <a href="/" class="ll-header-logo">
         <img src="/assets/images/image-0961fde4.png" alt="LaunchLayer" width="640" height="307" style="height: 38px; width: auto; display: block;" onError="this.onerror=null;this.src='/assets/images/image-cbf4c0a5.ico';">
       </a>
-      <input type="checkbox" id="ll-burger-toggle" class="ll-burger-input" style="display:none;">
+      <input type="checkbox" id="ll-burger-toggle" class="ll-burger-input" style="display:none;" aria-label="Menu">
       <label for="ll-burger-toggle" class="ll-burger-btn" aria-label="Toggle Menu">
         <span></span><span></span><span></span>
       </label>
