@@ -92,7 +92,7 @@ Charging port and DC jack repair is a flat **£65** where the port is removable 
 
 When the battery itself has failed, labour starts **from £49 plus the part**.
 
-You get a fixed quote before any part is ordered. A charging port or battery repair is usually back in 1–3 working days. New parts fitted on those repairs carry a 12-month warranty. If we can't fix it, **No-Fix, No-Fee** applies, so you don't pay for labour.
+You get a fixed quote before any part is ordered. A charging port or battery repair is usually back in 1–3 working days once the part is in. New parts fitted on those repairs carry a 12-month warranty. If we can't fix it, **No-Fix, No-Fee** applies, so you don't pay for labour.
 
 ## Bringing it in
 
@@ -116,7 +116,7 @@ Charging port and DC jack repair is a flat £65 where the port is removable or o
 
 ### How long does a repair take?
 
-A charging port or battery repair is usually back in 1–3 working days, and new parts fitted on those repairs carry a 12-month warranty.
+A charging port or battery repair is usually back in 1–3 working days once the part is in, and new parts fitted on those repairs carry a 12-month warranty.
 
 ### Can I use it with a dead battery?
 
