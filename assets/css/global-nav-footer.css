@@ -815,6 +815,43 @@ html body .launchlayer-floating-pill-container.ll-fab-footer {
   .ll-burger-input:checked ~ .ll-burger-btn span:nth-child(3) {
     transform: translateY(-7.5px) rotate(-45deg) !important;
   }
+
+  /* The checkbox is the menu control. Closed drawer links stay out of the tab order. */
+  .ll-burger-input {
+    display: block !important;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .ll-burger-input:focus-visible + .ll-burger-btn {
+    outline: 3px solid var(--color-focus, #1d4ed8);
+    outline-offset: 2px;
+  }
+
+  .ll-header-nav {
+    visibility: hidden;
+    transition: right .3s ease-in-out, visibility 0s linear .3s !important;
+  }
+
+  .ll-burger-input:checked ~ .ll-header-nav {
+    visibility: visible;
+    transition: right .3s ease-in-out !important;
+  }
+
+  /* The flattened Services list sets visibility:visible, which would stay
+     in the tab order while the drawer is shut. Follow the drawer instead. */
+  .ll-header-nav .ll-dropdown-menu {
+    visibility: hidden !important;
+  }
+
+  .ll-burger-input:checked ~ .ll-header-nav .ll-dropdown-menu {
+    visibility: visible !important;
+  }
 }
 
 /* ==========================================================================

@@ -71,26 +71,40 @@ test("notification fields keep the old names, in the friendlier email order", ()
     "bot-field",
     "First Name",
     "Last Name",
-    "Phone",
     "Email",
+    "Phone",
     "Service",
-    "Message",
     "how_heard",
     "town_area",
+    "Message",
     "utm_source",
     "utm_medium",
     "utm_campaign",
     "ll_test",
   ]);
 
-  assert.equal(labelFor(html, "ll-mail-first"), "First name");
-  assert.equal(labelFor(html, "ll-mail-last"), "Last name");
-  assert.equal(labelFor(html, "ll-mail-phone"), "Phone");
-  assert.equal(labelFor(html, "ll-mail-email"), "Email");
-  assert.equal(labelFor(html, "ll-mail-service"), "What it's about");
-  assert.equal(labelFor(html, "ll-mail-message"), "Their message");
-  assert.equal(labelFor(html, "ll-mail-heard"), "Heard about us via");
-  assert.equal(labelFor(html, "ll-mail-area"), "Town");
+  assert.match(html, /class="ll-mail-fields"/);
+  assert.equal(/id="ll-mail-/.test(html), false);
+  assert.equal(contact.includes("syncContactMailFields"), false);
+
+  const visibleNames = {
+    "ll-contact-first": "First Name",
+    "ll-contact-last": "Last Name",
+    "ll-contact-email": "Email",
+    "ll-contact-phone": "Phone",
+    "ll-contact-service": "Service",
+    "ll-contact-heard": "how_heard",
+    "ll-contact-area": "town_area",
+    "ll-contact-message": "Message",
+  };
+  for (const [id, fieldName] of Object.entries(visibleNames)) {
+    const tag = new RegExp(`<(input|select|textarea)\\b[^>]*\\bid="${id}"[^>]*>`).exec(html);
+    assert.ok(tag, id);
+    const found = /(?:^|\s)name="([^"]*)"/.exec(tag[0]);
+    assert.ok(found, `${id} should carry the notification name`);
+    assert.equal(found[1], fieldName);
+  }
+
   assert.equal(labelFor(html, "ll-utm-source"), "Came from link (source)");
   assert.equal(labelFor(html, "ll-utm-medium"), "Came from link (medium)");
   assert.equal(labelFor(html, "ll-utm-campaign"), "Came from link (campaign)");
@@ -104,21 +118,6 @@ test("notification fields keep the old names, in the friendlier email order", ()
   assert.match(html, /netlify-honeypot="bot-field"/);
   assert.match(html, /name="bot-field"/);
 
-  for (const id of [
-    "ll-contact-first",
-    "ll-contact-last",
-    "ll-contact-email",
-    "ll-contact-phone",
-    "ll-contact-service",
-    "ll-contact-heard",
-    "ll-contact-area",
-    "ll-contact-message",
-  ]) {
-    const tag = new RegExp(`<(input|select|textarea)\\b[^>]*\\bid="${id}"[^>]*>`).exec(html);
-    assert.ok(tag, id);
-    assert.equal(/\sname=/.test(tag[0]), false, `${id} should stay unnamed`);
-  }
-
   assert.match(html, /for="ll-contact-first">First Name</);
   assert.match(html, /for="ll-contact-last">Last Name</);
   assert.match(html, /for="ll-contact-email">Email /);
@@ -131,7 +130,7 @@ test("notification fields keep the old names, in the friendlier email order", ()
   assert.match(contact, /umami\.track\('contact-form-submit'/);
   assert.match(contact, /\/contact\/\?submitted=true/);
   assert.match(contact, /contact-form-email\.js\?v=email-20261010a/);
-  assert.match(contact, /syncContactMailFields/);
+  assert.equal(contact.includes("syncContactMailFields"), false);
   assert.match(contact, /field\.disabled = false/);
   assert.match(builds, /service:\s*'Custom PC Builds'/);
 });

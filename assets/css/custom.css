@@ -430,6 +430,9 @@ a.blog-categories {
   font-size: var(--text-sm);
   line-height: var(--leading-body);
 }
+#wickford-computer-repair > p + p,
+#wickford-computer-repair .ll-chips + p,
+.llhm-card p { font-size: 0.875rem; }
 .ll-chips { margin: 0 -0.75rem; } /* mobile: lets 2 columns fit one-line labels */
 @media (min-width: 720px) { .ll-chips { margin: 0; } }
 .ll-chip-grid {
