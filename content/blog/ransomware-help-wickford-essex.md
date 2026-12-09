@@ -4,7 +4,7 @@ title: Ransomware Help Wickford | Locked Files Essex
 headline: Ransomware in Wickford: What to Do If Your Files Are Locked
 description: Ransom note on a Wickford or Essex PC? What to do first, why paying in a panic rarely helps, and how we clean up and restore from a backup.
 date: 2026-12-09
-draft: true
+draft: false
 category: Cybersecurity
 category_path: Cybersecurity
 author: The LaunchLayer workshop
