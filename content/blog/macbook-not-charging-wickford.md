@@ -4,7 +4,7 @@ title: MacBook Not Charging? MagSafe, USB-C and Battery Checks
 headline: MacBook Plugged In But Not Charging? What macOS Is Telling You
 description: MacBook not charging in Wickford, or stuck at 80%? What the light means, and when it is the cable, port or battery. Free diagnostics.
 date: 2026-12-16
-draft: true
+draft: false
 category: Useful Tips
 category_path: Useful+Tips
 author: The LaunchLayer workshop
