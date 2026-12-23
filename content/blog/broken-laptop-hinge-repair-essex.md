@@ -2,7 +2,7 @@
 slug: broken-laptop-hinge-repair-essex
 title: Broken Laptop Hinge Repair Essex | Wickford Workshop
 headline: Broken Laptop Hinge in Essex? Repair It Before the Screen Goes Too
-description: Loose or snapped laptop hinge in Wickford, Rayleigh or Basildon? Stop opening the lid. When a repair beats a new machine.
+description: Loose or snapped laptop hinge in Wickford, Rayleigh or Basildon? Leave the lid as it is to protect the screen cable, and see when a repair beats a new laptop.
 date: 2026-12-23
 draft: false
 category: Useful Tips
@@ -18,7 +18,7 @@ We can repair a loose or broken hinge, and the sooner you bring it in, the less 
 
 We fix hinges on school Chromebooks, HP and Dell office laptops, and MacBooks that were fine until the lid got opened one-handed. Drop-off at the workshop is by appointment, so call **[07367 652987](tel:07367652987)** or send a message and we'll confirm a time and the address.
 
-## Three things to avoid with a loose hinge until we've seen it
+## Three ways to protect a loose hinge until we've seen it
 
 - **Rest it rather than using it "carefully".** Each open and close wears down the plastic that's still holding.
 - **Leave the lid free rather than taping or propping it in place.** Tape can hide a display cable that's already tearing.
@@ -44,7 +44,7 @@ If it's slow as well, that's a separate job. We'll price the hinge on its own, a
 
 A snapped hinge on a school Chromebook is usually still worth a look, but ask the school whether an independent repair is allowed before you book. Photos of the hinge help their IT contact decide. The [school Chromebook repair guide](/blog/school-chromebook-repair-wickford/) covers that side.
 
-## What we'll do instead
+## How we make the repair last
 
 We repair the screw mounts properly rather than gluing them, and we sort the hinge before fitting any new panel, so the old fault doesn't crack the new glass. Collection and return are free in Wickford (SS11/SS12). Elsewhere, collection is by arrangement.
 
