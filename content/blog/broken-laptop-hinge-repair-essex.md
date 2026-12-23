@@ -4,7 +4,7 @@ title: Broken Laptop Hinge Repair Essex | Wickford Workshop
 headline: Broken Laptop Hinge in Essex? Repair It Before the Screen Goes Too
 description: Loose or snapped laptop hinge in Wickford, Rayleigh or Basildon? Stop opening the lid. When a repair beats a new machine.
 date: 2026-12-23
-draft: true
+draft: false
 category: Useful Tips
 category_path: Useful+Tips
 author: The LaunchLayer workshop
