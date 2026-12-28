@@ -21,14 +21,14 @@ If you'd rather we look at it, call **[07367 652987](tel:07367652987)** or book 
 
 Try one step at a time. Stop when the battery starts to fill.
 
-1. **Read the battery menu.** "Charging On Hold", or a percentage sitting around 80%, is often Optimised Battery Charging or a Charge Limit you've set. Choose "Charge to Full Now" if you need it full today.
-2. **Check the adapter.** If the menu says "Not Charging" and the Mac still runs, the adapter may be underpowered. Use a compatible adapter of at least the wattage that came with the Mac.
+1. **Read the battery menu.** "Charging On Hold", or a percentage sitting around 80%, is often Optimised Battery Charging (macOS learning your routine and delaying charging past 80% to save the battery) or a Charge Limit you've set. Choose "Charge to Full Now" if you need it full today.
+2. **Check the adapter.** If the menu says "Not Charging" and the Mac still runs, the adapter may be underpowered. Use a compatible adapter with at least the same wattage (power rating, printed on the plug, e.g. 70W) as the one that came with the Mac.
 3. **Swap the cable and the port.** Some USB-C cables carry data only and won't charge. Try another charging cable, then another port.
 4. **Look at the MagSafe light,** on a Mac that has one. Amber means charging or on hold. Green means full.
 
 ## Not Charging or Charging On Hold
 
-Open the battery menu. "Charging On Hold" means Optimised Battery Charging is waiting. On newer Macs (Apple silicon, running macOS Tahoe 26.4 or later), you can set a Charge Limit between 80% and 100% in Battery settings. It holds charging at the level you chose, and the menu then says "Charged to [x]% Limit". When you need the battery full, choose "Charge to Full Now" from that menu.
+Open the battery menu. "Charging On Hold" means Optimised Battery Charging is waiting. On newer Macs (Apple's own M-series chips, running macOS Tahoe 26.4 or later), you can set a Charge Limit between 80% and 100% in Battery settings. It holds charging at the level you chose, and the menu then says "Charged to [x]% Limit". When you need the battery full, choose "Charge to Full Now" from that menu.
 
 Battery health management can also pause charging until the battery drops to 93% or lower. That pause is the Mac looking after the battery, not a sign it has failed.
 
@@ -54,7 +54,7 @@ Open Battery settings and look at the battery condition. "Service Recommended" m
 
 ## What a repair costs
 
-MacBook screen fitting is £85 plus the panel. A MacBook charging port is a flat £65 where the port is removable or on its own small board; ports soldered to the main board are quoted after diagnosis. Diagnostics are free, you get a fixed quote before any part is ordered, and **No-Fix, No-Fee** applies, so if we can't fix it you don't pay for labour. A new battery or charging port we fit carries a 12-month warranty, which covers those new parts on battery and charging-port jobs.
+A MacBook battery is from £49 plus the part. A MacBook charging port is a flat £65 where the port is removable or on its own small board; ports soldered to the main board are quoted after diagnosis. Diagnostics are free, you get a fixed quote before any part is ordered, and **No-Fix, No-Fee** applies, so if we can't fix it you don't pay for labour. A new battery or charging port we fit carries a 12-month warranty, which covers those new parts on battery and charging-port jobs.
 
 ## If it's a Windows laptop
 
@@ -70,7 +70,7 @@ Drop-off at the workshop is by appointment. Call **[07367 652987](tel:0736765298
 
 ### Why does my MacBook say Not Charging?
 
-It's often Optimised Battery Charging holding the battery near 80%, or a Charge Limit you've set in Battery settings. It can also be an underpowered adapter or a USB-C cable that doesn't charge. Check the battery menu first, then the adapter and the cable.
+It's often Optimised Battery Charging, which can delay charging past 80% when your Mac expects to stay plugged in for a while, or a Charge Limit you've set in Battery settings. It can also be an underpowered adapter or a USB-C cable that doesn't charge. Check the battery menu first, then the adapter and the cable.
 
 ### What does an amber MagSafe light mean?
 
@@ -78,11 +78,11 @@ Amber means charging's underway, or charging is on hold. Green means the battery
 
 ### How long does a MacBook repair take?
 
-A battery or charging-port job typically takes 1–3 working days. New parts we fit on those jobs carry a 12-month warranty.
+A battery or charging-port job usually takes 1–3 working days once the part is in. New parts we fit on those jobs carry a 12-month warranty.
 
 ### Do you collect the MacBook?
 
-Drop-off at the workshop is by appointment. Call **[07367 652987](tel:07367652987)** or [send a message](/contact/) and we'll confirm a time and the address. Collection and return are free in Wickford (SS11/SS12). Elsewhere, collection is by arrangement.
+Yes, free in Wickford (SS11/SS12), and by arrangement elsewhere. You can also drop it at the workshop by appointment; see What to bring above.
 
 ### What if you can't fix it?
 
